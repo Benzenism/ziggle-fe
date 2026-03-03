@@ -4,6 +4,7 @@ import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools';
 
 import '../styles.css';
 import { Toaster } from 'sonner';
+import InstallApp from '@/common/components/layout/install-app';
 
 import { ThemeProvider } from '@/common/lib/theme';
 
@@ -11,6 +12,7 @@ export const Route = createRootRoute({
   component: () => (
     <>
       <ThemeProvider>
+        <InstallApp />
         <Toaster />
         <Outlet />
       </ThemeProvider>
